@@ -1,5 +1,7 @@
 # SnapRecall: Real-Time Video Understanding with Cumulative Memory Routing
 
+
+[![arXiv](https://img.shields.io/badge/arXiv-2612.02857-b31b1b.svg)](https://arxiv.org/abs/2612.02857)
 <a href='https://huggingface.co/mjjung/SnapRecall-Full-4B'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Model%20-SnapRecall_Full-blue'></a>
 <a href='https://huggingface.co/mjjung/SnapRecall-Axis-4B'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Model%20-SnapRecall_Axis-blue'></a>
 
